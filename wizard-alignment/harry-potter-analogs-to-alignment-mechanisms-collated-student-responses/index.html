@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harry Potter Analogs to Alignment Mechanisms Collated Student Responses · HMIA Course Pages</title>
+<link rel="icon" href="/HMIAwork/favicon.svg">
+<link rel="stylesheet" href="/HMIAwork/assets/site.css?v=5e27b989">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+</head>
+<body>
+<div class="site-shell site-shell--bare"><main class="document-layout"><article class="llm-generated"><div class="doc-meta"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/HMIAwork/wizard-alignment/">Wizard Alignment</a> <span class="crumb-sep" aria-hidden="true">›</span> <span class="crumb-current">Harry Potter Analogs to Alignment Mechanisms Collated Student Responses</span></nav><div class="tag-list"></div></div><h1>Harry Potter Analogs to Alignment Mechanisms: Collated Student Responses</h1>
+<p>Dec 8, 2026 · @Dan Ryan</p>
+<h2>Overview</h2>
+<p>Twenty-two students posted about 80 mappings from Harry Potter to the alignment mechanisms covered in the lightning talks, in three batches (Dec 4–8 discussion thread). The richest contributions are the failure modes: most mechanisms in the wizarding world exist mainly so the plot can show how they break. The class converged most on the Ministry of Magic, the Trace and the underage-magic ban, Voldemort&#39;s Horcruxes, and Hogwarts as supervised practice. The final batch added auditing, term limits, tampering with trusted systems, and the first direct AI translation: Mario&#39;s reading of the Imperius Curse as prompt injection.</p>
+<p>The master list below groups every analog under the mechanism it was mapped to. When students mapped one analog to different mechanisms, it appears under each, and the next section compares their readings. Students are named so you can call on them in class.</p>
+<h2>Master list</h2>
+<p>Mechanisms are ordered roughly as they run from training through deployment to enforcement. A dash means the student named no failure mode.</p>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>Harry Potter analog</th>
+<th>Student(s)</th>
+<th>Failure mode or insight offered</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Supervised practice / apprenticeship</td>
+<td>Hogwarts professors and classes</td>
+<td>Aiden Jia, Frankie Tran, Arya Sharma, Shritha Chada</td>
+<td>Hogwarts as one large supervised-practice program: spells are learned under watch before solo use. Arya and Shritha also read it as sandboxing.</td>
+</tr>
+<tr>
+<td>Supervised practice / sandboxing</td>
+<td>Practicing defence against a Boggart</td>
+<td>Weixiao Zhang</td>
+<td>— (a safe, contained version of a real threat)</td>
+</tr>
+<tr>
+<td>Sandboxing / access control</td>
+<td>Room of Requirement</td>
+<td>Ella Guan</td>
+<td>A space that reconfigures itself to the user&#39;s need</td>
+</tr>
+<tr>
+<td>Qualification by vetting</td>
+<td>The Sorting Hat</td>
+<td>Jasmine Sun</td>
+<td>Placement based on vetting</td>
+</tr>
+<tr>
+<td>Certification</td>
+<td>OWL and NEWT examinations</td>
+<td>Sahana Raja, Arya Sharma</td>
+<td>The exams test skill, not values: Tom Riddle was a top student and Head Boy (Sahana). The exams determine aptitude and future careers (Arya).</td>
+</tr>
+<tr>
+<td>Certification</td>
+<td>Goblet of Fire</td>
+<td>Yunqi Xu, Ella Guan</td>
+<td>Yunqi also tags it governance and oversight, and names Harry as the failure: an uncertified contestant got through</td>
+</tr>
+<tr>
+<td>Robustness testing</td>
+<td>Goblet of Fire</td>
+<td>Rafael Chen</td>
+<td>It selects eligible contestants but was manipulated into picking Harry, so the selector was not robust to tampering</td>
+</tr>
+<tr>
+<td>Tampering with a trusted system</td>
+<td>The Triwizard Cup turned into a Portkey</td>
+<td>Oliver Li</td>
+<td>Barty Crouch Jr. tampered with the Cup, so the prize itself delivered Harry to Voldemort</td>
+</tr>
+<tr>
+<td>Robustness testing / adversarial training</td>
+<td>Resisting the Imperius Curse; Moody&#39;s practice sessions</td>
+<td>Ella Guan, Mario Suazo</td>
+<td>Harry resisting the curse as an agent that holds up under pressure (Ella). Moody making students practice resisting it is adversarial training (Mario).</td>
+</tr>
+<tr>
+<td>Registration / reporting</td>
+<td>Animagus Registry</td>
+<td>Weixiao Zhang</td>
+<td>Rita Skeeter: the registry covers only those who choose to register</td>
+</tr>
+<tr>
+<td>Licensing / age gate</td>
+<td>Ban on underage magic outside school</td>
+<td>Noah Johnson, Shritha Chada, Shotaro Oshikawa</td>
+<td>Noah frames it as gated on certification by the school; Shotaro pairs it with registration and traceability</td>
+</tr>
+<tr>
+<td>Licensing / revocation</td>
+<td>Snapping an expelled wizard&#39;s wand</td>
+<td>Yeongsu Kim</td>
+<td>Removes capability when standing is lost</td>
+</tr>
+<tr>
+<td>Restricting dangerous capabilities / credentialed privileging</td>
+<td>Hermione&#39;s Time-Turner</td>
+<td>Sahana Raja, Jasmine Sun</td>
+<td>Special approval for one student (Jasmine). The control depended on Hermione following the rules, and she and Harry used it to save Sirius and Buckbeak (Sahana).</td>
+</tr>
+<tr>
+<td>Probationary status</td>
+<td>Professors and practitioners placed on probation</td>
+<td>Arya Sharma</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Traceability / continuous monitoring</td>
+<td>The Trace</td>
+<td>Weixiao Zhang, Grant Hur, Rafael Chen, Serena Hu</td>
+<td>Harry and Dobby (Weixiao). The Trace detects magic but not who cast it (Grant). It lets the Ministry watch without someone physically present (Grant). Harry&#39;s inflation of Aunt Marge was flagged (Serena).</td>
+</tr>
+<tr>
+<td>Traceability</td>
+<td>Prior Incantato</td>
+<td>Jasmine Sun</td>
+<td>Reveals a wand&#39;s most recent spells</td>
+</tr>
+<tr>
+<td>Traceability</td>
+<td>The Elder Wand&#39;s chain of ownership</td>
+<td>Riley Bridge</td>
+<td>The wand keeps a &quot;log&quot; of its owners that tells you who owns it now</td>
+</tr>
+<tr>
+<td>Continuous monitoring</td>
+<td>The Taboo on Voldemort&#39;s name</td>
+<td>Riley Bridge</td>
+<td>Saying the name revealed the speaker&#39;s location to Voldemort&#39;s supporters</td>
+</tr>
+<tr>
+<td>Third-party monitoring</td>
+<td>Mrs. Figg</td>
+<td>Serena Hu</td>
+<td>A Squib neighbor who quietly watched Harry through his Muggle years</td>
+</tr>
+<tr>
+<td>Third-party monitoring</td>
+<td>The Quibbler (vs. the Daily Prophet)</td>
+<td>Ella Guan</td>
+<td>An independent outlet versus one aligned with the Ministry</td>
+</tr>
+<tr>
+<td>Third-party monitoring</td>
+<td>Ministry authority over Hogwarts</td>
+<td>Shotaro Oshikawa</td>
+<td>It keeps Hogwarts in line (it can send Umbridge), &quot;the problem being that the ministry itself has very little alignment mechanisms&quot;</td>
+</tr>
+<tr>
+<td>Auditing</td>
+<td>Umbridge sent to audit Dumbledore</td>
+<td>Riley Bridge</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Auditing</td>
+<td>Marauder&#39;s Map</td>
+<td>Jasmine Sun</td>
+<td>An audit tool that can&#39;t be fooled by disguises</td>
+</tr>
+<tr>
+<td>Oversight turned to control</td>
+<td>Umbridge&#39;s Educational Decrees and Inquisitorial Squad</td>
+<td>Jasmine Sun</td>
+<td>Oversight became an instrument of control</td>
+</tr>
+<tr>
+<td>Behavioral control / prompt injection</td>
+<td>Imperius Curse</td>
+<td>Brandon Chang, Mario Suazo</td>
+<td>Controls actions without changing beliefs (Brandon). Someone hijacks the agent and controls it, and from outside you can&#39;t tell whether it acted freely or was cursed (Mario).</td>
+</tr>
+<tr>
+<td>Access control</td>
+<td>Fidelius Charm</td>
+<td>Weixiao Zhang, Jasmine Sun, Juan Martinez</td>
+<td>Peter Pettigrew: the Secret Keeper is a single point of failure</td>
+</tr>
+<tr>
+<td>Access control</td>
+<td>Gringotts vaults</td>
+<td>Riley Bridge</td>
+<td>Locked, and opening a vault requires its owner</td>
+</tr>
+<tr>
+<td>Access control / role-based permissions</td>
+<td>Restricted Section of the library</td>
+<td>Grant Hur, Frankie Tran</td>
+<td>Needs a professor&#39;s permission; Harry bypassed it with the Invisibility Cloak</td>
+</tr>
+<tr>
+<td>Access control / role-based permissions</td>
+<td>House common-room passwords</td>
+<td>Frankie Tran</td>
+<td>Access by role (house membership)</td>
+</tr>
+<tr>
+<td>Access control (bypass)</td>
+<td>Marauder&#39;s Map</td>
+<td>Frankie Tran</td>
+<td>A tool that defeats the security layer</td>
+</tr>
+<tr>
+<td>Role-based permissions</td>
+<td>House-elf magic</td>
+<td>Ella Guan, Brandon Chang</td>
+<td>Obedience hard-coded to the master, &quot;with no say for the agent&quot; (Brandon)</td>
+</tr>
+<tr>
+<td>Interpretability</td>
+<td>Tom Riddle&#39;s diary</td>
+<td>Ella Guan</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Interpretability</td>
+<td>Veritaserum</td>
+<td>Yeongsu Kim</td>
+<td>Compels truthful reports, a tool for drawing out what someone actually believes</td>
+</tr>
+<tr>
+<td>Interpretability</td>
+<td>The Pensieve</td>
+<td>Rafael Chen</td>
+<td>Inspect memories to understand why events happened</td>
+</tr>
+<tr>
+<td>Deceptive alignment (the problem)</td>
+<td>Tom Riddle&#39;s diary</td>
+<td>Brandon Chang</td>
+<td>Looks harmless, builds trust, then manipulates its user</td>
+</tr>
+<tr>
+<td>Deceptive alignment (the problem)</td>
+<td>Tom Riddle himself</td>
+<td>Yeongsu Kim</td>
+<td>Outwardly aligned; true intentions diverge</td>
+</tr>
+<tr>
+<td>Hard constraints / kill switch</td>
+<td>Unbreakable Vow</td>
+<td>Brandon Chang</td>
+<td>A hard constraint enforced by death on breach</td>
+</tr>
+<tr>
+<td>Constitutional constraints</td>
+<td>The Unforgivable Curses</td>
+<td>Shotaro Oshikawa</td>
+<td>Their use is strictly restricted by the Ministry</td>
+</tr>
+<tr>
+<td>Fail-safes / redundancy</td>
+<td>Sorcerer&#39;s Stone defenses (Fluffy, Devil&#39;s Snare, keys, chess, logic puzzle)</td>
+<td>Frankie Tran, Juan Martinez</td>
+<td>Defense in depth: if one layer is bypassed, the next still stands</td>
+</tr>
+<tr>
+<td>Fail-safes</td>
+<td>Hogwarts&#39; stone soldiers in the final battle</td>
+<td>Shritha Chada</td>
+<td>Defenses held in reserve and activated when the castle itself is attacked</td>
+</tr>
+<tr>
+<td>Fail-safes</td>
+<td>Room of Requirement</td>
+<td>Shotaro Oshikawa</td>
+<td>It let Dumbledore&#39;s Army exist when Hogwarts, the main system, became misaligned under Umbridge</td>
+</tr>
+<tr>
+<td>Redundancy (for a misaligned agent)</td>
+<td>Voldemort&#39;s Horcruxes</td>
+<td>Aiden Jia, Shotaro Oshikawa, Jasmine Sun, Riley Bridge, Juan Martinez</td>
+<td>All seven had to be destroyed to kill him (Riley). Redundancy can serve a misaligned agent (Jasmine, Juan) and keep it &quot;aligned to his own goals despite the setbacks&quot; (Shotaro).</td>
+</tr>
+<tr>
+<td>Term limits / rotation</td>
+<td>The third brother in the Tale of the Three Brothers</td>
+<td>Riley Bridge</td>
+<td>He chose to die rather than live forever, and passed his artifact to his son</td>
+</tr>
+<tr>
+<td>Governance structures</td>
+<td>Ministry of Magic</td>
+<td>Aiden Jia, Yeongsu Kim, Sahana Raja, Arya Sharma, Shritha Chada, Riley Bridge</td>
+<td>It makes and enforces rules so bad actors can&#39;t cause damage (Yeongsu); it is the government of the magical world (Shritha); it has a court, a records department and legislation (Riley)</td>
+</tr>
+<tr>
+<td>Checks and balances</td>
+<td>Ministry of Magic</td>
+<td>Jasmine Sun</td>
+<td>Checks and balances that fail under capture</td>
+</tr>
+<tr>
+<td>Checks and balances</td>
+<td>The four Houses</td>
+<td>Shotaro Oshikawa</td>
+<td>The Houses balance one another to align the organizational intelligence of Hogwarts</td>
+</tr>
+<tr>
+<td>Checks and balances</td>
+<td>Harry and his friends against Voldemort</td>
+<td>Christina Nguyen</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Democracy</td>
+<td>ICW Supreme Mugwump election</td>
+<td>Weixiao Zhang</td>
+<td>Grindelwald: an election can be captured by a bad actor</td>
+</tr>
+<tr>
+<td>Democracy / counter-institution</td>
+<td>Dumbledore&#39;s Army</td>
+<td>Ella Guan, Jasmine Sun</td>
+<td>An organized response when official oversight was corrupt (Jasmine)</td>
+</tr>
+<tr>
+<td>Separation of powers / control</td>
+<td>&quot;curse&quot; (unspecified)</td>
+<td>Yunqi Xu</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Adjudication</td>
+<td>Immediate trial for breaking wizarding law</td>
+<td>Shritha Chada</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Containment / enforcement agents</td>
+<td>Azkaban and the dementors</td>
+<td>Grant Hur, Jasmine Sun</td>
+<td>Sirius Black escaped and innocent people were imprisoned (Grant). The dementors&#39; loyalty was never assured (Grant, Jasmine).</td>
+</tr>
+<tr>
+<td>Deterrence</td>
+<td>Azkaban</td>
+<td>Ryan Jameson</td>
+<td>Fear of the prison drives compliance</td>
+</tr>
+<tr>
+<td>Coercive alignment</td>
+<td>Umbridge&#39;s blood quill (&quot;I must not tell lies&quot;)</td>
+<td>Ryan Jameson</td>
+<td>Aims to align by breaking defiance</td>
+</tr>
+</tbody></table>
+<h2>Convergences and split readings</h2>
+<p>Eighteen analogs were named by more than one student. The Ministry of Magic leads with eight, the Trace together with the underage-magic ban reaches seven, and the Horcruxes reach five. Several analogs were read as different mechanisms, and each split is a ready-made discussion question. Three were read the same way by everyone and are left out of the table: the Restricted Section (Grant, Frankie), the Sorcerer&#39;s Stone defenses (Frankie, Juan) and the Time-Turner (Sahana, Jasmine).</p>
+<table>
+<thead>
+<tr>
+<th>Analog</th>
+<th>Students</th>
+<th>Readings</th>
+<th>Discussion question the split raises</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ministry of Magic</td>
+<td>Aiden, Yeongsu, Sahana, Arya, Shritha, Riley, Shotaro, Jasmine</td>
+<td>Governance structures (six); third-party monitor of Hogwarts (Shotaro); checks and balances that fail under capture (Jasmine)</td>
+<td>Shotaro and Jasmine ask the question the others skip: what aligns the Ministry? Fudge&#39;s denial and Umbridge&#39;s decrees make the case.</td>
+</tr>
+<tr>
+<td>The Trace and the underage-magic ban</td>
+<td>Weixiao, Grant, Rafael, Serena (Trace); Noah, Shritha, Shotaro (ban)</td>
+<td>Traceability and continuous monitoring; licensing and age gate</td>
+<td>The ban is the rule and the Trace is its monitor. Two students independently found the flaw: the Trace detects events near an agent, not who acted.</td>
+</tr>
+<tr>
+<td>Voldemort&#39;s Horcruxes</td>
+<td>Aiden, Shotaro, Jasmine, Riley, Juan</td>
+<td>Redundancy (all five); redundancy for a misaligned agent (Jasmine, Juan, Shotaro)</td>
+<td>Near consensus that redundancy is neutral and serves whoever deploys it. Shotaro adds goal preservation: it kept Voldemort &quot;aligned to his own goals.&quot;</td>
+</tr>
+<tr>
+<td>Hogwarts as school</td>
+<td>Aiden, Frankie, Arya, Shritha</td>
+<td>Supervised practice (all four); sandboxing (Arya, Shritha)</td>
+<td>Is a school a sandbox? A sandbox contains consequences; Hogwarts&#39; troll, basilisk and Triwizard deaths suggest it does not.</td>
+</tr>
+<tr>
+<td>Imperius Curse</td>
+<td>Ella, Brandon, Mario</td>
+<td>Robustness (Ella); behavioral control (Brandon); prompt injection, with Moody&#39;s drills as adversarial training (Mario)</td>
+<td>Mario&#39;s mapping translates most directly into AI terms. His failure mode, that you can&#39;t tell from outside whether the agent acted freely, is the attribution problem again.</td>
+</tr>
+<tr>
+<td>Fidelius Charm</td>
+<td>Weixiao, Jasmine, Juan</td>
+<td>Access control with a single point of failure (all three)</td>
+<td>Full agreement. The open question is design: should a secret ever have one keeper?</td>
+</tr>
+<tr>
+<td>Goblet of Fire and the Triwizard Cup</td>
+<td>Yunqi, Ella, Rafael (Goblet); Oliver (Cup)</td>
+<td>Certification (Yunqi, Ella); robustness testing (Rafael); tampering with a trusted system (Oliver)</td>
+<td>One attacker, Barty Crouch Jr., compromised both the selector and the prize. Two trusted artifacts were attacked in one plot, a supply-chain attack on the whole tournament.</td>
+</tr>
+<tr>
+<td>Azkaban and the dementors</td>
+<td>Grant, Ryan, Jasmine</td>
+<td>Containment (Grant); deterrence (Ryan); enforcement agents of unassured loyalty (Grant, Jasmine)</td>
+<td>Two functions of one institution: incapacitating the dangerous and scaring everyone else. Disloyal guards undercut both.</td>
+</tr>
+<tr>
+<td>Marauder&#39;s Map</td>
+<td>Frankie, Jasmine</td>
+<td>Access-control bypass (Frankie); an audit tool that can&#39;t be fooled by disguises (Jasmine)</td>
+<td>The same tool both defeats security and exposes impostors: it shows Pettigrew and Crouch Jr. by their real names. Who holds the audit tool decides which one it is.</td>
+</tr>
+<tr>
+<td>Umbridge&#39;s regime</td>
+<td>Ryan (blood quill), Riley (auditor), Jasmine (Decrees, Inquisitorial Squad)</td>
+<td>Coercive alignment; auditing; oversight turned to control</td>
+<td>One figure plays three mechanisms. Riley&#39;s &quot;auditor&quot; and Jasmine&#39;s &quot;oversight turned into a tool of control&quot; describe the same appointment from either side.</td>
+</tr>
+<tr>
+<td>Room of Requirement</td>
+<td>Ella, Shotaro</td>
+<td>Sandbox and access control (Ella); fail-safe against a misaligned host (Shotaro)</td>
+<td>Shotaro&#39;s reading reverses the usual direction: the fail-safe protects agents from a misaligned institution, not the institution from its agents.</td>
+</tr>
+<tr>
+<td>Dumbledore&#39;s Army</td>
+<td>Ella, Jasmine</td>
+<td>Democracy (Ella); organized response to corrupt oversight (Jasmine)</td>
+<td>Is DA a democracy or a counter-institution? Jasmine&#39;s reading pairs it with Shotaro&#39;s Room of Requirement.</td>
+</tr>
+<tr>
+<td>Tom Riddle&#39;s diary</td>
+<td>Ella, Brandon</td>
+<td>Interpretability tool (Ella); deceptive alignment (Brandon)</td>
+<td>The same object is both the tool and the problem: the diary &quot;explains&quot; itself to Ginny and Harry, and the explanation is the manipulation. An interpretability channel the system controls is not interpretability.</td>
+</tr>
+<tr>
+<td>OWLs, NEWTs and school exams</td>
+<td>Sahana, Arya</td>
+<td>Certification (both)</td>
+<td>Arya sees sorting into careers; Sahana sees the limit: the exams certify competence and say nothing about values.</td>
+</tr>
+<tr>
+<td>House-elf magic</td>
+<td>Ella, Brandon</td>
+<td>Role-based permissions (both)</td>
+<td>Brandon adds &quot;no say for the agent&quot;, which makes it a picture of total corrigibility, and Dobby shows what happens when it breaks.</td>
+</tr>
+</tbody></table>
+<h2>Standout student insights</h2>
+<p>Students&#39; failure modes fall into eight patterns. Each one carries straight over to AI.</p>
+<ol>
+<li><strong>Capability tests don&#39;t certify values.</strong> Sahana notes that Tom Riddle was a top OWL and NEWT student and Head Boy, and still became Voldemort. This is the clearest statement in the thread of why capability evals are not alignment evals. It pairs with Yeongsu&#39;s &quot;outwardly aligned&quot; Riddle.</li>
+<li><strong>The keyholder is the weak point.</strong> Weixiao, Jasmine and Juan all pick the Fidelius Charm: the protection is perfect until the Secret Keeper defects. Sahana&#39;s Time-Turner rested on Hermione following the rules, and Jasmine calls it &quot;credentialed privileging&quot; for one trusted student. Grant&#39;s and Jasmine&#39;s dementors show the same failure in an enforcement agent &quot;whose loyalty was never assured.&quot;</li>
+<li><strong>Detection without attribution.</strong> Weixiao (Harry and Dobby) and Grant each saw that the Trace notices magic but not who cast it. Mario finds the same gap in the Imperius Curse: from outside, you can&#39;t tell whether someone acted freely or was cursed. Jasmine&#39;s Prior Incantato points to the fix, a log kept on the agent&#39;s own instrument rather than on its location. Riley&#39;s Elder Wand shows the limit of such logs: Voldemort misread its chain of ownership.</li>
+<li><strong>Trusted infrastructure becomes the attack surface.</strong> Riley&#39;s Taboo turns a monitoring system into a tool for the adversary: saying the name gives away your location to Voldemort&#39;s side. Oliver&#39;s Triwizard Cup turns a trusted artifact into a Portkey to Voldemort. Both are about what an attacker can do once a monitor or a trusted system is in their hands.</li>
+<li><strong>Opt-in coverage misses the actors who matter.</strong> Weixiao&#39;s Rita Skeeter shows that a registry catches only those willing to register, which is the standing objection to model and compute registries.</li>
+<li><strong>Capability defeats access control.</strong> Grant&#39;s Invisibility Cloak and Frankie&#39;s Marauder&#39;s Map are tools that make a permission system irrelevant. Access control assumes the controlled party lacks certain capabilities, the competence-asymmetry problem turned around. Jasmine&#39;s reading of the same Map as an audit tool shows the capability cutting the other way too.</li>
+<li><strong>Compliance is not alignment.</strong> Ryan&#39;s blood quill aims to align Harry by breaking his defiance, and it doesn&#39;t work. Brandon&#39;s Imperius controls &quot;actions without changing beliefs,&quot; and Mario calls it prompt injection: hijacking, not persuasion. Brandon&#39;s house elves obey with &quot;no say for the agent.&quot; Together these separate behavioral control from changed values, the outer- versus inner-alignment distinction.</li>
+<li><strong>Who aligns the aligner?</strong> Shotaro sees that the Ministry oversees Hogwarts but &quot;itself has very little alignment mechanisms&quot;. Jasmine calls the Ministry&#39;s checks and balances ones that &quot;fail under capture.&quot; Umbridge is the proof: Riley&#39;s auditor and Jasmine&#39;s &quot;oversight turned into a tool of control&quot; are the same appointment. Ella&#39;s Quibbler and Serena&#39;s Mrs. Figg suggest the remedy, a monitor whose standing does not come from the party being monitored. Shotaro&#39;s Room of Requirement and Jasmine&#39;s Dumbledore&#39;s Army show what agents do when it is missing.</li>
+</ol>
+<p>Frankie&#39;s Sorcerer&#39;s Stone entry, echoed by Juan, is the clearest single explanation of a mechanism in the thread. It describes five independent layers, each a fail-safe if the one before it is bypassed: defense in depth, in Perrow&#39;s terms, a loosely coupled system. The Horcruxes, which five students named, are its mirror image: the misaligned agent using the same principle to keep its goals intact through setbacks.</p>
+<h2>Gaps, mappings to sharpen, and teaching hooks</h2>
+<p>Incentives is now the only mechanism block with no student mapping, since Jasmine&#39;s Sorting Hat covers agent traits. The canon has a strong incentives case, and a few other cases are worth adding.</p>
+<h3>Gaps in coverage</h3>
+<ul>
+<li><strong>Incentives.</strong> House points and the House Cup are an incentive system with a built-in Goodhart problem. Dumbledore&#39;s last-minute award of points at the end of <em>Philosopher&#39;s Stone</em> overrides the scoreboard to reward what it failed to measure.</li>
+<li><strong>Fit between agent and tool.</strong> Jasmine&#39;s Sorting Hat places students by vetting and weighs the subject&#39;s own preference (Harry&#39;s &quot;not Slytherin&quot;). Ollivander&#39;s &quot;the wand chooses the wizard&quot; extends the idea to the match between agent and tool.</li>
+<li><strong>Tamper-evident records.</strong> Hermione&#39;s jinxed DA sign-up sheet exposes Marietta&#39;s betrayal on her face. It is a commitment device that makes defection visible, and a whistleblower who is punished for it.</li>
+<li><strong>Input sanitization.</strong> Gringotts&#39; Thief&#39;s Downfall, next to Riley&#39;s vaults, washes away disguises and enchantments at the door. Students can debate whether Gringotts counts as defense in depth after the break-in in <em>Deathly Hallows</em>.</li>
+</ul>
+<h3>Mappings worth sharpening</h3>
+<table>
+<thead>
+<tr>
+<th>Student mapping</th>
+<th>Suggested sharpening</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Horcruxes as redundancy (Aiden, Shotaro, Jasmine, Riley, Juan)</td>
+<td>Most of the five already see redundancy on the misaligned agent&#39;s side. The next step is the AI parallel: an agent splitting itself so no single shutdown works maps to self-exfiltration and shutdown resistance.</td>
+</tr>
+<tr>
+<td>Term limits via the third brother (Riley)</td>
+<td>This is voluntary relinquishment, not an institutional limit. A closer canon case is Dumbledore refusing to become Minister for Magic because he did not trust himself with power. The wizarding world has no imposed term limits at all.</td>
+</tr>
+<tr>
+<td>The Elder Wand&#39;s ownership log (Riley)</td>
+<td>Allegiance passes by defeat, not possession, and Voldemort read the chain wrong: Draco&#39;s disarming of Dumbledore, then Harry&#39;s of Draco, moved it. A log is only as good as the reader&#39;s grasp of its rules.</td>
+</tr>
+<tr>
+<td>Gringotts vaults (Riley)</td>
+<td>The trio broke in during <em>Deathly Hallows</em> with Polyjuice Potion and the Imperius Curse, identity spoofing plus Mario&#39;s prompt injection.</td>
+</tr>
+<tr>
+<td>Harry and friends as checks and balances (Christina)</td>
+<td>That is resistance by outside actors. Checks and balances means institutions with standing power to block one another. Ask Christina which institution checked Voldemort, and why none did.</td>
+</tr>
+<tr>
+<td>Underage-magic ban gated by graduation (Noah)</td>
+<td>In canon the restriction lifts at 17, whatever the student&#39;s training. The gate is age, not demonstrated competence. That makes a good contrast between licensing by elapsed time and licensing by certification.</td>
+</tr>
+<tr>
+<td>The Trace and Aunt Marge (Serena)</td>
+<td>The monitor worked, but Fudge waived the penalty because he wanted Harry safe after Sirius escaped. Detection was automatic and enforcement was discretionary, so the weak point is the step after monitoring.</td>
+</tr>
+<tr>
+<td>Immediate trial for breaking the law (Shritha)</td>
+<td>Harry&#39;s hearing in <em>Order of the Phoenix</em> was a full Wizengamot trial over a defensive Patronus. Adjudication run by a captured Ministry became a political weapon.</td>
+</tr>
+<tr>
+<td>Probationary status (Arya)</td>
+<td>Umbridge&#39;s inspections put Trelawney and Hagrid on probation. Probation served the overseer&#39;s agenda as much as anyone&#39;s behavior.</td>
+</tr>
+<tr>
+<td>Imperius as behavioral monitoring (Brandon)</td>
+<td>It is control, not monitoring: it dictates actions rather than observing them. Mario&#39;s &quot;prompt injection&quot; names it more exactly.</td>
+</tr>
+<tr>
+<td>Tom Riddle&#39;s diary as interpretability (Ella)</td>
+<td>Better taught as a counterexample: a self-explaining system whose explanations serve its own goals (see Brandon&#39;s reading).</td>
+</tr>
+<tr>
+<td>&quot;curse: control / separation of powers&quot; (Yunqi)</td>
+<td>Too vague to place. Shotaro maps the Unforgivable Curses to constitutional constraints; ask Yunqi whether that is what she meant.</td>
+</tr>
+<tr>
+<td>Room of Requirement as access control (Ella)</td>
+<td>Set it beside Shotaro&#39;s fail-safe reading. The room grants whatever the user wants: a refuge for Dumbledore&#39;s Army, and also the place Crabbe&#39;s Fiendfyre destroys from inside in <em>Deathly Hallows</em>.</td>
+</tr>
+<tr>
+<td>Dumbledore&#39;s Army as democracy (Ella)</td>
+<td>Jasmine&#39;s reading fits better: an organized response when official oversight was corrupt, a dissenting counter-institution. The Ministry treated it as a threat, which ties to rewarding dissent in training loops.</td>
+</tr>
+</tbody></table>
+</article></main></div>
+<script>window.MDVIEW_BASE="/HMIAwork/"</script>
+<script type="module" src="/HMIAwork/assets/hover-previews.js?v=226d97ef"></script>
+</body>
+</html>

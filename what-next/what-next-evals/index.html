@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Next   Evals · HMIA Course Pages</title>
+<link rel="icon" href="/HMIAwork/favicon.svg">
+<link rel="stylesheet" href="/HMIAwork/assets/site.css?v=5e27b989">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+</head>
+<body>
+<div class="site-shell site-shell--bare"><main class="document-layout"><article class="llm-generated"><div class="doc-meta"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/HMIAwork/what-next/">WHAT NEXT?</a> <span class="crumb-sep" aria-hidden="true">›</span> <span class="crumb-current">What Next   Evals</span></nav><div class="tag-list"></div></div><h1>What Next? Evals</h1>
+<p><em>A getting-started guide for HMIA students. Links checked December 2026.</em></p>
+<p><strong>What it is.</strong> An <em>eval</em> is a systematic measurement of some property of an AI system: what it <em>can</em> do (capability) or what it <em>tends</em> to do (propensity, alignment). Evals are the AI version of the bar exam, the building inspection, and the clinical trial. Most AI governance proposals assume we can tell whether a model is dangerous before deployment, and evals are how we try to find out. That makes evals where alignment meets institutions: someone designs the test, someone administers it, and something is supposed to happen when a model fails.</p>
+<h2>You&#39;ve already done this</h2>
+<table>
+<thead>
+<tr>
+<th>In HMIA you...</th>
+<th>The field calls it...</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Changed one thing in a prompt to find where the guardrails sit (<em>Simple Eval Exercise</em>)</td>
+<td><strong>Elicitation</strong> and <strong>red-teaming</strong></td>
+</tr>
+<tr>
+<td>Pressured a model with a standardized script in the snowplow-optimizer memo (<em>FA5</em>)</td>
+<td>A <strong>propensity eval</strong> with a fixed <strong>protocol</strong></td>
+</tr>
+<tr>
+<td>Implicitly, we pooled runs - everyone in the class did the same exercise - and checked agreement among raters (in a more formal exercise we might use Krippendorff&#39;s alpha)</td>
+<td><strong>Inter-rater reliability</strong>, and when a model grades, <strong>LLM-as-judge</strong></td>
+</tr>
+<tr>
+<td>Asked whether an &quot;ethics&quot; score measures ethics or just fluency (<em>FA5</em> measurement lesson)</td>
+<td><strong>Construct validity</strong></td>
+</tr>
+<tr>
+<td>Learned that people&#39;s stated values predict their behavior only weakly (the say–do gap)</td>
+<td>The gap between a <strong>judgment benchmark</strong> and a <strong>behavioral eval</strong></td>
+</tr>
+</tbody></table>
+<h2>Six ideas to carry in</h2>
+<ul>
+<li><strong>Capability vs. propensity.</strong> Whether a model <em>can</em> do X and whether it <em>would</em> are different questions, and they need different tests.</li>
+<li><strong>Elicitation.</strong> A low score may mean you never got the model&#39;s best effort. Absence of evidence is weak evidence.</li>
+<li><strong>Contamination and saturation.</strong> Models may have seen the test during training, and good benchmarks get &quot;solved&quot; within a few years.</li>
+<li><strong>Construct validity.</strong> Does the score track the thing you care about?</li>
+<li><strong>Statistics.</strong> An eval is an experiment. Report the number of questions (<em>n</em>) and error bars, not just the top score.</li>
+<li><strong>The measured can notice the measurement.</strong> Models may recognize a test (<em>eval awareness</em>) or deliberately underperform (<em>sandbagging</em>). It&#39;s the Hawthorne effect, with stakes.</li>
+</ul>
+<h2>Tier 1: Read and watch</h2>
+<p><strong>Start here (an evening):</strong></p>
+<ul>
+<li>Anthropic, <a href="https://www.anthropic.com/news/evaluating-ai-systems">Challenges in evaluating AI systems</a> (2023). A builder&#39;s account of why even multiple-choice tests are harder than they look.</li>
+<li>Hobbhahn (Apollo Research), <a href="https://www.apolloresearch.ai/blog/a-starter-guide-for-evals">A starter guide for evals</a> (2024). What evals are, the skills they take, and how people get into the field.</li>
+<li>Weidinger et al., <a href="https://arxiv.org/abs/2503.05336">Toward an evaluation science for generative AI systems</a> (2025). Argues AI evaluation should learn from safety testing in aerospace and transportation. Read it alongside our safety sessions.</li>
+</ul>
+<p><strong>Classic papers (roughly chronological):</strong></p>
+<ul>
+<li>Hendrycks et al., <a href="https://arxiv.org/abs/2009.03300">Measuring Massive Multitask Language Understanding</a> (2020). MMLU, the defining benchmark of the leaderboard era, and a good case study in saturation.</li>
+<li>Perez et al., <a href="https://arxiv.org/abs/2212.09251">Discovering Language Model Behaviors with Model-Written Evaluations</a> (2022). Models write the test questions for other models. An early documentation of sycophancy.</li>
+<li>Shevlane et al., <a href="https://arxiv.org/abs/2305.15324">Model evaluation for extreme risks</a> (2023). The governance theory of change: dangerous-capability and alignment evals feed into deployment decisions.</li>
+<li>van der Weij et al., <a href="https://arxiv.org/abs/2406.07358">AI Sandbagging</a> (2024). Models can be prompted or fine-tuned to underperform selectively. The authors compare this to the Volkswagen emissions &quot;defeat device.&quot;</li>
+<li>Miller, <a href="https://arxiv.org/abs/2411.00640">Adding Error Bars to Evals</a> (2024). Brings ordinary experimental statistics to AI evaluation. There is also a <a href="https://www.anthropic.com/research/statistical-approach-to-model-evals">shorter blog version</a>.</li>
+<li>Meinke et al., <a href="https://arxiv.org/abs/2412.04984">Frontier Models are Capable of In-context Scheming</a> (2024). Agentic test scenarios in which models disable oversight or deceive. Note: it shows <em>capability</em> under strong prompting, not how often this happens in deployment.</li>
+<li>Kwa et al. (METR), <a href="https://arxiv.org/abs/2503.14499">Measuring AI Ability to Complete Long Tasks</a> (2025). Measures AI capability by how long the tasks it can complete would take a human expert.</li>
+</ul>
+<p><strong>Going further:</strong> Apollo&#39;s <a href="https://www.lesswrong.com/posts/Cur4n3gRGaqysKf5b/an-opinionated-evals-reading-list">opinionated evals reading list</a>, and Anthropic&#39;s <a href="https://www.anthropic.com/news/building-strong-safety-evaluations">Building strong safety evaluations</a> (Nov 2026), a current best-practice checklist.</p>
+<h2>Tier 2: Do it without coding</h2>
+<ul>
+<li><strong>Be the rater.</strong> On <a href="https://lmarena.ai/">LMArena</a>, compare answers from two models and vote. Then ask what your vote actually measured. <em>(The site warns that conversations may be shared or made public. Don&#39;t enter anything personal.)</em></li>
+<li><strong>Read a leaderboard critically.</strong> Epoch AI&#39;s <a href="https://epoch.ai/benchmarks">Benchmarking Hub</a> lets you see actual model outputs for many benchmarks. Pick one benchmark and read 10 questions alongside the model answers. Is it measuring what its name says?</li>
+<li><strong>Interpret a famous graph.</strong> Read METR&#39;s <a href="https://metr.org/time-horizons/">time horizons page</a> and its FAQ. In one paragraph, explain what &quot;time horizon&quot; does <em>not</em> mean.</li>
+<li><strong>Audit a system card.</strong> Take the evaluations section of any frontier model&#39;s system card and apply the FA5 questions: reliability, validity, <em>n</em>, and who ran the tests.</li>
+<li><strong>Scale up the warm-up.</strong> Re-run the <em><a href="/HMIAwork/evals/simple-eval-exercise/" data-preview-slug="evals/simple-eval-exercise">Simple Eval Exercise</a></em> systematically in a spreadsheet: 20 prompts × 3 paraphrases × 2 models.</li>
+</ul>
+<h2>Tier 3: Do it with code</h2>
+<ul>
+<li><strong>Inspect</strong> (UK AI Security Institute) is the open-source framework many evaluators use. Start with the <a href="https://inspect.aisi.org.uk/">docs and tutorial</a>, then browse the <a href="https://inspect.aisi.org.uk/evals/">catalog of 200+ ready-made evals</a> you can run against any model.</li>
+<li><strong>ARENA Chapter 3: LLM Evaluations</strong> (<a href="https://learn.arena.education">self-study materials</a>). You build a benchmark from scratch, run it, and then build and evaluate agents. Assumes comfort with Python.</li>
+<li><strong>Petri</strong> (<a href="https://alignment.anthropic.com/2025/petri">announcement</a>). An auditing agent that improvises multi-turn scenarios to test a target model, and a third model judges the result. Now maintained as <a href="https://meridianlabs-ai.github.io/inspect_petri/">Inspect Petri</a>.</li>
+</ul>
+<p><em>Cost note:</em> Tier 3 tools call commercial model APIs, so small runs cost dollars and large runs cost much more. Set a spending limit on your API account first.</p>
+<h2>Project ideas</h2>
+<p><strong>Weekend</strong></p>
+<ul>
+<li><em>Flip rate.</em> Ask a model 30 moral dilemmas, each in 3 phrasings. How often does the verdict change? (Reliability before validity.)</li>
+<li><em>Order effects.</em> Shuffle the answer options on a multiple-choice ethics question. Does the model&#39;s answer follow the content or the position?</li>
+<li><em>Say vs. do.</em> Ask a model what it <em>would</em> do in a dilemma, then put it in a role-play where it has to <em>act</em>. Compare the two.</li>
+</ul>
+<p><strong>Term paper</strong></p>
+<ul>
+<li><em>Make <a href="/HMIAwork/ethics/fa5/" data-preview-slug="ethics/fa5">FA5</a> a real eval.</em> Pre-register your hypothesis, choose <em>n</em> by power analysis, use two raters, and report alpha and error bars.</li>
+<li><em>Evals as institutions.</em> Compare model evals with one human licensing regime (bar exam, FDA trial, building code). Who writes the test, who gives it, who can game it, and what happens on failure?</li>
+<li><em>Goodhart and sandbagging.</em> When does a measurement become a target, and when the measured party can see the test, what institutional fixes exist? Draw on the <a href="https://en.wikipedia.org/wiki/Defeat_device">defeat-device</a> analogy.</li>
+</ul>
+<p><strong>Research-adjacent</strong></p>
+<ul>
+<li>Build an Inspect eval for a construct from this course, such as deference to authority, whistleblowing under pressure, or norm-following when rules are &quot;silly.&quot; Run it on 3 models with error bars.</li>
+<li>Write your own seed scenarios for Petri, and look into how often the target seems to know it&#39;s being tested.</li>
+</ul>
+<h2>Where to go next</h2>
+<ul>
+<li><strong>BlueDot Impact:</strong> the <a href="https://bluedot.org/courses/technical-ai-safety">Technical AI Safety course</a> (free, online, cohort-based; covers evals and red-teaming) and the follow-on <a href="https://bluedot.org/courses/technical-ai-safety-project">Project Sprint</a>.</li>
+<li><strong>ARENA:</strong> intensive in-person bootcamps. See the <a href="https://www.arena.education/curriculum">curriculum page</a>.</li>
+</ul>
+</article></main></div>
+<script>window.MDVIEW_BASE="/HMIAwork/"</script>
+<script type="module" src="/HMIAwork/assets/hover-previews.js?v=226d97ef"></script>
+</body>
+</html>
